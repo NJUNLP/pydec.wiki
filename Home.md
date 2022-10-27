@@ -1,1 +1,1 @@
-Welcome to the pydec wiki!
+We maintain documentation in the docs folder of the repository, please redirect to this [page](https://github.com/DoubleVII/pydec/tree/master/docs).
