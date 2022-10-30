@@ -1,1 +1,1 @@
-We maintain documentation in the docs folder of the repository, please redirect to this [page](https://github.com/DoubleVII/pydec/tree/master/docs).
+We maintain documentation in the docs folder of the repository, please redirect to [this page](https://doublevii.github.io/pydec/).
